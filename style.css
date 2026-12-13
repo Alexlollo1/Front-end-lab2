@@ -1,0 +1,68 @@
+/* === 2.1. Реалізація через position === */
+.scene-position {
+    position: relative;
+    width: 300px;
+    height: 260px;
+    margin: 12px auto;
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+}
+
+.shape-pos {
+    position: absolute;
+    width: 145px;
+    height: 145px;
+    border-radius: 32px;
+    border: 2px solid #2b2623;
+    outline: 2px solid #2b2623;
+    outline-offset: -6px;
+    box-sizing: border-box;
+}
+
+.shape-pos-top {
+    top: 24px;
+    left: 42px;
+    background-color: rgba(247, 198, 146, 0.85);
+    z-index: 1;
+}
+
+.shape-pos-bottom {
+    top: 92px;
+    left: 112px;
+    background-color: rgba(188, 142, 152, 0.72);
+    z-index: 2;
+}
+
+/* === 2.2. Реалізація через transform === */
+.scene-transform {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 300px;
+    height: 260px;
+    margin: 12px auto;
+    padding: 24px 0 0 42px;
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    box-sizing: border-box;
+}
+
+.shape-tr {
+    width: 145px;
+    height: 145px;
+    border-radius: 32px;
+    border: 2px solid #2b2623;
+    outline: 2px solid #2b2623;
+    outline-offset: -6px;
+    box-sizing: border-box;
+}
+
+.shape-tr-top {
+    background-color: rgba(247, 198, 146, 0.85);
+    transform: translate(0, 0);
+}
+
+.shape-tr-bottom {
+    background-color: rgba(188, 142, 152, 0.72);
+    transform: translate(70px, -77px);
+}

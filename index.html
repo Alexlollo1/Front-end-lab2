@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="HTML5, CSS3, таблиці, rowspan, colspan, hover, transform, position">
+    <meta name="description" content="Лабораторна робота №2">
+    <title>ЛР-2</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        table.var8-table {
+            width: 720px;
+            border-collapse: collapse;
+            margin: 20px auto;
+            font-size: 16px;
+        }
+
+        table.var8-table td {
+            border: 2px solid #444444;
+            padding: 12px 14px;
+            text-align: center;
+            vertical-align: middle;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        /* 1-й рядок: #188f8f, контрастний білий текст */
+        table.var8-table tr.row-1 {
+            background-color: #188f8f;
+            color: #ffffff;
+        }
+
+        /* 2-й рядок: #f5f518, контрастний темний текст */
+        table.var8-table tr.row-2 {
+            background-color: #f5f518;
+            color: #111111;
+        }
+
+        /* Зміна на протилежні кольори при :hover */
+        table.var8-table tr.row-1:hover {
+            background-color: #f5f518;
+            color: #111111;
+        }
+
+        table.var8-table tr.row-2:hover {
+            background-color: #188f8f;
+            color: #ffffff;
+        }
+
+        .task-block {
+            width: 340px;
+            margin: 28px auto;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <table class="var8-table">
+        <!-- 1-й рядок: -->
+        <tr class="row-1">
+            <td>Один</td>
+            <td>Два</td>
+            <td rowspan="2">Три</td>
+            <td colspan="2">Чотири</td>
+            <td rowspan="2">П'ять</td>
+        </tr>
+        <!-- 2-й рядок: -->
+        <tr class="row-2">
+            <td colspan="2">Шість</td>
+            <td>Сім</td>
+            <td>Вісім</td>
+        </tr>
+        <!-- 3-й рядок: додаткова структурна частина макета -->
+        <tr>
+            <td colspan="2">Девять</td>
+            <td colspan="4">Десять</td>
+        </tr>
+    </table>
+
+    <div class="task-block">
+        <h2>Завдання 2.1 (position)</h2>
+        <div class="scene-position">
+            <div class="shape-pos shape-pos-top"></div>
+            <div class="shape-pos shape-pos-bottom"></div>
+        </div>
+    </div>
+
+    <div class="task-block">
+        <h2>Завдання 2.2 (transform)</h2>
+        <div class="scene-transform">
+            <div class="shape-tr shape-tr-top"></div>
+            <div class="shape-tr shape-tr-bottom"></div>
+        </div>
+    </div>
+
+</body>
+</html>
